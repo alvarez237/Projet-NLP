@@ -1,0 +1,28 @@
+[theme]
+base = "light"
+primaryColor = "#1e4d45"
+backgroundColor = "#f6f1e7"
+secondaryBackgroundColor = "#ece4d4"
+textColor = "#1f2a2e"
+borderColor = "#d9cdb6"
+linkColor = "#1e4d45"
+baseRadius = "medium"
+buttonRadius = "full"
+showSidebarBorder = false
+font = "Work Sans:https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600&display=swap"
+headingFont = "Fraunces:https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&display=swap"
+headingFontWeights = [700, 600, 600, 600, 600, 600]
+chartCategoricalColors = ["#1e4d45", "#6f9488", "#b9c9c2", "#3f6b60", "#93ada4", "#8c8577", "#c9bfae", "#5b605c"]
+
+[theme.sidebar]
+backgroundColor = "#1e4d45"
+secondaryBackgroundColor = "#28604f"
+textColor = "#f6f1e7"
+primaryColor = "#f6f1e7"
+borderColor = "#3b7363"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false

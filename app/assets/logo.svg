@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 48" width="220" height="48">
+  <path d="M8 4 h22 v38 l-11 -8 l-11 8 z" fill="#e0a83a"/>
+  <path d="M8 4 h22 v6 h-22 z" fill="#c8553d"/>
+  <text x="40" y="32" font-family="Fraunces, Georgia, serif" font-size="25" font-weight="700" fill="#f6f1e7">Marque-page</text>
+</svg>

@@ -1,0 +1,8 @@
+date,backend,iteration,weights,thresholds,P@3,nDCG@3,P@10,MRR
+2026-12-06 11:59,sbert,v0 poids égaux,"{""description"": 1.0, ""themes"": 1.0, ""atmosphere"": 1.0, ""style"": 1.0, ""genre"": 1.0, ""avoid"": 0.6, ""liked_book"": 1.0, ""complexity"": 1.0, ""pace"": 1.0}",{},0.708,0.731,0.688,0.835
+2026-12-06 11:59,sbert,v1 défaut,{},{},0.792,0.783,0.738,0.822
+2026-12-06 11:59,sbert,v2 description dominante,"{""description"": 5.0}",{},0.792,0.794,0.769,0.856
+2026-12-06 12:00,sbert,v3 genre renforcé,"{""genre"": 4.0}",{},0.833,0.827,0.756,0.861
+2026-12-06 12:00,sbert,v4 sans complexité/rythme,"{""complexity"": 0.0, ""pace"": 0.0}",{},0.792,0.769,0.756,0.799
+2026-12-06 12:00,sbert,v5 filtres souples forts,{},"{""period_malus"": 0.15, ""length_malus"": 0.15}",0.792,0.783,0.731,0.822
+2026-12-06 12:00,sbert,v6 pénalité forte,"{""avoid"": 1.0}","{""avoid_tau"": 0.45}",0.792,0.783,0.738,0.822

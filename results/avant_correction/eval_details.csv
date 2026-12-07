@@ -1,0 +1,257 @@
+backend,mode,lang,profile,name,n_relevant,P@3,nDCG@3,P@10,MRR,top3
+tfidf,text,fr,P01,Roman psychologique,1048,0.0,0.0,0.0,0.0,Ahsoka | The Love Letter | Monsters in the Dark
+tfidf,text,fr,P02,Dystopie totalitaire,1398,0.0,0.0,0.0,0.0,Ahsoka | The Love Letter | Monsters in the Dark
+tfidf,text,fr,P03,Fantasy épique,1747,0.6666666666666666,0.7653606369886217,0.9,1.0,Demonstorm | The Knight | The Legend of the Winterking: The Crown of Nandur
+tfidf,text,fr,P04,Enquête policière,6727,0.0,0.0,0.1,0.16666666666666666,Ahsoka | The Love Letter | Monsters in the Dark
+tfidf,text,fr,P05,Romance légère,5620,0.0,0.0,0.1,0.2,Remember Today | Romiette and Julio | Knight's Fork
+tfidf,text,fr,P06,Seconde Guerre mondiale,435,0.3333333333333333,0.23463936301137822,0.2,0.3333333333333333,The Philadelphia Story | Liberty's Crusade | The Cage
+tfidf,text,fr,P07,Horreur surnaturelle,2387,0.0,0.0,0.0,0.0,Ahsoka | The Love Letter | Monsters in the Dark
+tfidf,text,fr,P08,Space opera,876,0.0,0.0,0.2,0.14285714285714285,Forerunner Foray | Open Minds | The Golden Man
+tfidf,text,fr,P09,Classique XIXe,4421,0.0,0.0,0.0,0.0,The Exile and the Sorcerer | Retread Shop | Home
+tfidf,text,fr,P10,Jeunesse 10 ans,3286,1.0,1.0,1.0,1.0,Peter and the Shadow Thieves | Pobby and Dingan | The Amulet of Samarkand
+tfidf,text,fr,P11,YA fantasy (15 ans),4909,0.6666666666666666,0.5307212739772434,0.9,0.5,Invisible Terror Collection: The Haunting/The Guardian/The Encounter | Sever | Navigating the Stars
+tfidf,text,fr,P12,Humour et satire,2978,0.0,0.0,0.0,0.0,Ahsoka | The Love Letter | Monsters in the Dark
+tfidf,text,fr,P13,Romance paranormale,2954,1.0,1.0,1.0,1.0,Bound by Flames | Marked by the Vampire | Zen and the Art of Vampires
+tfidf,text,fr,P14,Saga familiale,1504,0.0,0.0,0.0,0.0,Miss Perfect | The Fall of Lucifer | Prince of Darkness
+tfidf,text,fr,P15,Thriller psychologique,173,0.0,0.0,0.0,0.0,Wraith | The Glory | Plain Paradise
+tfidf,text,fr,P16,Post-apocalyptique,739,0.3333333333333333,0.2960819109658652,0.1,0.5,The Overdue Life of Amy Byler | Nightfall | Untamed
+tfidf,text,en,P01,Roman psychologique,1048,0.0,0.0,0.0,0.0,The Center of Everything | The Dosadi Experiment | Soulmates Dissipate
+tfidf,text,en,P02,Dystopie totalitaire,1398,0.3333333333333333,0.46927872602275644,0.3,1.0,Deception | Ahsoka | We Are Legion (We Are Bob)
+tfidf,text,en,P03,Fantasy épique,1747,1.0,1.0,0.8,1.0,Sacrifice | The Knight | The Enchanted Forest Chronicles
+tfidf,text,en,P04,Enquête policière,6727,0.3333333333333333,0.46927872602275644,0.2,1.0,The Perfect Poison | Dark Need | Witch Wolf
+tfidf,text,en,P05,Romance légère,5620,0.3333333333333333,0.46927872602275644,0.4,1.0,Tied to the Tracks | The Slide | Insight
+tfidf,text,en,P06,Seconde Guerre mondiale,435,0.3333333333333333,0.23463936301137822,0.4,0.3333333333333333,The Shattering: Prelude to Cataclysm | Silver Borne | Saving Private Ryan
+tfidf,text,en,P07,Horreur surnaturelle,2387,0.0,0.0,0.0,0.0,The Exiled Queen | Bliss: An Anthology of Novellas | Shiv Crew
+tfidf,text,en,P08,Space opera,876,0.0,0.0,0.5,0.25,"The Variable Man | Bellwether | The Foundation Novels 7-Book Bundle: Foundation, Foundation and Empire, Second Foundation, Foundation's Edge, Foundation and Earth, Prelude to Foundation, Forward the Foundation"
+tfidf,text,en,P09,Classique XIXe,4421,0.0,0.0,0.0,0.0,"Don't Worry Mama | Viva Jacquelina! Being an Account of the Further Adventures of Jacky Faber, Over the Hills and Far Away | Home"
+tfidf,text,en,P10,Jeunesse 10 ans,3286,1.0,1.0,1.0,1.0,The Roar | Prince Caspian | The Land of Green Ginger
+tfidf,text,en,P11,YA fantasy (15 ans),4909,1.0,1.0,0.8,1.0,Magic Beginnings | Spy Glass | Spiral Path
+tfidf,text,en,P12,Humour et satire,2978,1.0,1.0,0.6,1.0,10 Things to Do Before I Die | Greegs & Ladders | Earth (The Book): A Visitor's Guide to the Human Race
+tfidf,text,en,P13,Romance paranormale,2954,0.6666666666666666,0.7039180890341347,0.9,1.0,Vampyre Kisses | Awakened | Bewitched in Time
+tfidf,text,en,P14,Saga familiale,1504,0.0,0.0,0.4,0.2,Coming Home | A Bird Without Wings | Miss Nobody
+tfidf,text,en,P15,Thriller psychologique,173,0.0,0.0,0.0,0.0,The Glory | Emma's Secret | Cemetery Street
+tfidf,text,en,P16,Post-apocalyptique,739,0.3333333333333333,0.46927872602275644,0.4,1.0,The Sowing | Tales of Aradia the Last Witch Volume 1 | Doctor Who: Engines of War
+tfidf,full,fr,P01,Roman psychologique,1048,0.0,0.0,0.1,0.1,Surfacing | Literacy and Longing in L.A. | The Nest
+tfidf,full,fr,P02,Dystopie totalitaire,1398,0.3333333333333333,0.2960819109658652,0.5,0.5,Vector Prime | The Blemished | Running with the Demon
+tfidf,full,fr,P03,Fantasy épique,1747,1.0,1.0,0.9,1.0,The Written | Wings of Wrath | The Knight
+tfidf,full,fr,P04,Enquête policière,6727,1.0,1.0,1.0,1.0,Private Killer | A Great Reckoning | When
+tfidf,full,fr,P05,Romance légère,5620,1.0,1.0,1.0,1.0,To the Moon and Back | Loveless | Screwdrivered
+tfidf,full,fr,P06,Seconde Guerre mondiale,435,0.6666666666666666,0.7653606369886217,0.4,1.0,The Baker's Daughter | Code Name Verity | Larkswood
+tfidf,full,fr,P07,Horreur surnaturelle,2387,1.0,1.0,1.0,1.0,Isabella Moon | The Wolves of Midwinter | The Child Thief
+tfidf,full,fr,P08,Space opera,876,0.3333333333333333,0.46927872602275644,0.5,1.0,Ninth City Burning | Illegal Aliens | Wind from the Abyss
+tfidf,full,fr,P09,Classique XIXe,4421,1.0,1.0,1.0,1.0,Little Women | Two on a Tower | Père Goriot
+tfidf,full,fr,P10,Jeunesse 10 ans,3286,1.0,1.0,1.0,1.0,House of Secrets | The Three Pigs | Jinx
+tfidf,full,fr,P11,YA fantasy (15 ans),4909,1.0,1.0,1.0,1.0,A Quest of Heroes | The Unsuspecting Mage | Heir of Sea and Fire
+tfidf,full,fr,P12,Humour et satire,2978,1.0,1.0,0.8,1.0,The Queen and I | Blueprints Of The Afterlife | National Lampoon: 1964 High School Yearbook: 39th Reunion Edition
+tfidf,full,fr,P13,Romance paranormale,2954,1.0,1.0,0.8,1.0,"Blood, Body and Mind | The Wolf Within | Touched"
+tfidf,full,fr,P14,Saga familiale,1504,0.6666666666666666,0.5307212739772434,0.6,0.5,"Absalom, Absalom! | Love Always | The Secrets of Midwives"
+tfidf,full,fr,P15,Thriller psychologique,173,0.0,0.0,0.2,0.25,The Dinner | The List | Midnight Exposure
+tfidf,full,fr,P16,Post-apocalyptique,739,0.6666666666666666,0.7653606369886217,0.5,1.0,The Old Man and the Wasteland | Return | Scared Stiff: Tales of Sex and Death
+tfidf,full,en,P01,Roman psychologique,1048,0.3333333333333333,0.23463936301137822,0.1,0.3333333333333333,Surfacing | Nemesis | Tilt
+tfidf,full,en,P02,Dystopie totalitaire,1398,1.0,1.0,0.8,1.0,Among the Free | The Book of the Unnamed Midwife | Open Minds
+tfidf,full,en,P03,Fantasy épique,1747,0.6666666666666666,0.7653606369886217,0.8,1.0,"The Written | The Belgariad, Vol. 1: Pawn of Prophecy / Queen of Sorcery / Magician's Gambit | Heritage of the Xandim"
+tfidf,full,en,P04,Enquête policière,6727,1.0,1.0,1.0,1.0,The Mystery of the Blue Train | Private Killer | Cold Justice
+tfidf,full,en,P05,Romance légère,5620,1.0,1.0,1.0,1.0,To the Moon and Back | A Little Love Story | The Butterfly Garden
+tfidf,full,en,P06,Seconde Guerre mondiale,435,0.6666666666666666,0.5307212739772434,0.8,0.5,One Night in Winter | The Women in the Castle | The Assault
+tfidf,full,en,P07,Horreur surnaturelle,2387,1.0,1.0,0.8,1.0,Petals on the Wind | Second Child | Houdini Heart
+tfidf,full,en,P08,Space opera,876,0.6666666666666666,0.7653606369886217,0.8,1.0,A Fire Upon the Deep | Ninth City Burning | Illegal Aliens
+tfidf,full,en,P09,Classique XIXe,4421,1.0,1.0,1.0,1.0,Selected Poems of Victor Hugo: A Bilingual Edition | Uncle's Dream | John Donne's Poetry
+tfidf,full,en,P10,Jeunesse 10 ans,3286,1.0,1.0,1.0,1.0,Lost and Found | Charlie the Caterpillar | Circles in the Stream
+tfidf,full,en,P11,YA fantasy (15 ans),4909,1.0,1.0,1.0,1.0,The Blue Djinn of Babylon | The Zodiac Legacy: Convergence | Hex Education
+tfidf,full,en,P12,Humour et satire,2978,1.0,1.0,0.8,1.0,Dancing in My Nuddy-Pants | The Misanthrope | Earth (The Book): A Visitor's Guide to the Human Race
+tfidf,full,en,P13,Romance paranormale,2954,0.6666666666666666,0.5307212739772434,0.9,0.5,"Knight & Play | Revelation | Blood, Body and Mind"
+tfidf,full,en,P14,Saga familiale,1504,0.6666666666666666,0.7653606369886217,0.8,1.0,The Good Daughters | Every Visible Thing | The Astonishing Color of After
+tfidf,full,en,P15,Thriller psychologique,173,0.3333333333333333,0.23463936301137822,0.4,0.3333333333333333,The Dinner | A Place of Hiding | Disclaimer
+tfidf,full,en,P16,Post-apocalyptique,739,1.0,1.0,0.8,1.0,Elysium | The Old Man and the Wasteland | Schism
+word2vec,text,fr,P01,Roman psychologique,1048,0.0,0.0,0.0,0.0,Pinktoes: A Novel | Liberty's Crusade | Puckoon
+word2vec,text,fr,P02,Dystopie totalitaire,1398,0.3333333333333333,0.23463936301137822,0.2,0.3333333333333333,Never Cry Werewolf | The Hacker and the Ants | The Alliance
+word2vec,text,fr,P03,Fantasy épique,1747,0.0,0.0,0.3,0.16666666666666666,The Diary of a Social Butterfly | Liberty's Crusade | UnCONventional
+word2vec,text,fr,P04,Enquête policière,6727,0.6666666666666666,0.7653606369886217,0.7,1.0,Sins & Shadows | Dead Reckoning | Mortal Sins
+word2vec,text,fr,P05,Romance légère,5620,0.0,0.0,0.0,0.0,The Philadelphia Story | Blueprints Of The Afterlife | Pinktoes: A Novel
+word2vec,text,fr,P06,Seconde Guerre mondiale,435,0.0,0.0,0.0,0.0,The Risen Empire | Ravenheart | Asterix the Legionary
+word2vec,text,fr,P07,Horreur surnaturelle,2387,0.0,0.0,0.0,0.0,Puckoon | Pinktoes: A Novel | Liberty's Crusade
+word2vec,text,fr,P08,Space opera,876,0.3333333333333333,0.2960819109658652,0.2,0.5,The Kitchens of Canton | Tales of Known Space: The Universe of Larry Niven | The Dragons of Babel
+word2vec,text,fr,P09,Classique XIXe,4421,0.3333333333333333,0.2960819109658652,0.1,0.5,The Kitchens of Canton | The Big Trip Up Yonder | Pinktoes: A Novel
+word2vec,text,fr,P10,Jeunesse 10 ans,3286,1.0,1.0,1.0,1.0,Sandokan: The Pirates of Malaysia | The Amulet of Samarkand | Dragon Rider
+word2vec,text,fr,P11,YA fantasy (15 ans),4909,0.6666666666666666,0.7039180890341347,0.7,1.0,Thinner Than Thou | Is He or Isn't He? | SuperMutant Magic Academy
+word2vec,text,fr,P12,Humour et satire,2978,0.3333333333333333,0.46927872602275644,0.4,1.0,Blueprints Of The Afterlife | Pinktoes: A Novel | Liberty's Crusade
+word2vec,text,fr,P13,Romance paranormale,2954,1.0,1.0,0.9,1.0,"The Morganville Vampires, Volume 2 | Bound to Shadows | Zane's Redemption"
+word2vec,text,fr,P14,Saga familiale,1504,0.0,0.0,0.1,0.2,"Liberty's Crusade | Puckoon | The Vampire King (The Horn King, #3)"
+word2vec,text,fr,P15,Thriller psychologique,173,0.0,0.0,0.0,0.0,Drop Dead Beautiful | The Glory | Concurrent Relationships
+word2vec,text,fr,P16,Post-apocalyptique,739,0.0,0.0,0.1,0.2,The Crystal Frontier | Liberty's Crusade | Pinktoes: A Novel
+word2vec,text,en,P01,Roman psychologique,1048,0.0,0.0,0.0,0.0,Invisible Terror Collection: The Haunting/The Guardian/The Encounter | The Center of Everything | A Hero's Tale
+word2vec,text,en,P02,Dystopie totalitaire,1398,0.3333333333333333,0.46927872602275644,0.2,1.0,The Book of the Unnamed Midwife | Hero at the Fall | The Genesis
+word2vec,text,en,P03,Fantasy épique,1747,0.6666666666666666,0.7039180890341347,0.9,1.0,Last of the Nephilim | Creatures of Light and Darkness | Eldest
+word2vec,text,en,P04,Enquête policière,6727,0.6666666666666666,0.5307212739772434,0.5,0.5,The Red Hand | Wraith | House Rules
+word2vec,text,en,P05,Romance légère,5620,0.3333333333333333,0.2960819109658652,0.4,0.5,"Perfect | Little Bitty Lies | Here, Home, Hope"
+word2vec,text,en,P06,Seconde Guerre mondiale,435,0.6666666666666666,0.7039180890341347,0.3,1.0,Saving Private Ryan | My French Whore | Rena's Promise
+word2vec,text,en,P07,Horreur surnaturelle,2387,0.3333333333333333,0.46927872602275644,0.3,1.0,Eerie | Carousel Tides | Shiv Crew
+word2vec,text,en,P08,Space opera,876,1.0,1.0,0.8,1.0,Tales of Known Space: The Universe of Larry Niven | Navigating the Stars | Dark Mirror
+word2vec,text,en,P09,Classique XIXe,4421,0.0,0.0,0.1,0.1111111111111111,Pinktoes: A Novel | The Jane Austen Book Club | Blueprints Of The Afterlife
+word2vec,text,en,P10,Jeunesse 10 ans,3286,1.0,1.0,1.0,1.0,Syren | The Amazing Maurice and His Educated Rodents | The Land of Green Ginger
+word2vec,text,en,P11,YA fantasy (15 ans),4909,1.0,1.0,1.0,1.0,Magic Beginnings | The Awakening of Ren Crown | Storm Glass
+word2vec,text,en,P12,Humour et satire,2978,0.3333333333333333,0.2960819109658652,0.7,0.5,Girl Soldier | The Uncommon Reader | The Beginning of Everything
+word2vec,text,en,P13,Romance paranormale,2954,0.6666666666666666,0.5307212739772434,0.9,0.5,Sacrifice | ReVamped | Bound to Shadows
+word2vec,text,en,P14,Saga familiale,1504,1.0,1.0,0.5,1.0,A Sister's Promise | One Summer | A Place of Peace
+word2vec,text,en,P15,Thriller psychologique,173,0.0,0.0,0.0,0.0,A Hero's Tale | Girl Soldier | The Fault in Our Stars
+word2vec,text,en,P16,Post-apocalyptique,739,1.0,1.0,0.7,1.0,In the After | The Vagrant | They Feed (Bloodborne)
+word2vec,full,fr,P01,Roman psychologique,1048,0.0,0.0,0.0,0.0,Snow | How to Get Filthy Rich in Rising Asia | You Exist Too Much
+word2vec,full,fr,P02,Dystopie totalitaire,1398,0.3333333333333333,0.2960819109658652,0.5,0.5,Venus Plus X | Adjustment Day | Eye of Cat
+word2vec,full,fr,P03,Fantasy épique,1747,1.0,1.0,0.9,1.0,The Written | A Game of Thrones / A Clash of Kings | The Tower on the Rift
+word2vec,full,fr,P04,Enquête policière,6727,1.0,1.0,1.0,1.0,Glass Houses | Cover Her Face | Death at La Fenice
+word2vec,full,fr,P05,Romance légère,5620,1.0,1.0,1.0,1.0,Painted Faces | Wild Designs | Screwdrivered
+word2vec,full,fr,P06,Seconde Guerre mondiale,435,0.6666666666666666,0.7039180890341347,0.4,1.0,Peace | Dream of the Walled City | All That I Am
+word2vec,full,fr,P07,Horreur surnaturelle,2387,1.0,1.0,1.0,1.0,And the Ass Saw the Angel | A Choir of Ill Children | Angelica
+word2vec,full,fr,P08,Space opera,876,0.6666666666666666,0.7039180890341347,0.7,1.0,Ringworld's Children | The Dervish House | A Fire Upon the Deep
+word2vec,full,fr,P09,Classique XIXe,4421,1.0,1.0,1.0,1.0,Zofloya | Atala / René | Diary of a Madman and Other Stories
+word2vec,full,fr,P10,Jeunesse 10 ans,3286,1.0,1.0,1.0,1.0,Ella Enchanted | Gnomes | The Girl Who Could Fly
+word2vec,full,fr,P11,YA fantasy (15 ans),4909,1.0,1.0,1.0,1.0,Spin the Dawn | Eona: The Last Dragoneye | Court of Fives
+word2vec,full,fr,P12,Humour et satire,2978,1.0,1.0,1.0,1.0,"My Life and Hard Times | The Dilbert Principle: A Cubicle's-Eye View of Bosses, Meetings, Management Fads & Other Workplace Afflictions | Parliament of Whores: A Lone Humorist Attempts to Explain the Entire U.S. Government"
+word2vec,full,fr,P13,Romance paranormale,2954,1.0,1.0,0.7,1.0,A Taste of Midnight | The Sweetest Dark | The Watcher
+word2vec,full,fr,P14,Saga familiale,1504,0.0,0.0,0.2,0.2,Optic Nerve | The Sea House | The Epicure's Lament
+word2vec,full,fr,P15,Thriller psychologique,173,0.0,0.0,0.2,0.25,Drive | Pink Slips | A Kiss Before Dying
+word2vec,full,fr,P16,Post-apocalyptique,739,1.0,1.0,0.4,1.0,The Postman | Wasteland | The Children of Men
+word2vec,full,en,P01,Roman psychologique,1048,0.0,0.0,0.2,0.16666666666666666,Belong to Me | Pastoralia | Breath
+word2vec,full,en,P02,Dystopie totalitaire,1398,0.6666666666666666,0.5307212739772434,0.9,0.5,Venus Plus X | Elysium | Vortex
+word2vec,full,en,P03,Fantasy épique,1747,0.6666666666666666,0.7039180890341347,0.8,1.0,The Written | The Second Siege | The Tower on the Rift
+word2vec,full,en,P04,Enquête policière,6727,1.0,1.0,1.0,1.0,Truly Devious | The Lonely Dead | The Teacher
+word2vec,full,en,P05,Romance légère,5620,1.0,1.0,1.0,1.0,A Little Love Story | God-Shaped Hole | His Perfect Imperfection
+word2vec,full,en,P06,Seconde Guerre mondiale,435,0.3333333333333333,0.23463936301137822,0.4,0.3333333333333333,Coram Boy | One Night in Winter | To See You Again: A True Story of Love in a Time of War
+word2vec,full,en,P07,Horreur surnaturelle,2387,1.0,1.0,1.0,1.0,A Choir of Ill Children | Red Hill | Nathaniel
+word2vec,full,en,P08,Space opera,876,1.0,1.0,0.7,1.0,Ringworld's Children | Death Star | Tiamat's Wrath
+word2vec,full,en,P09,Classique XIXe,4421,1.0,1.0,1.0,1.0,Zofloya | The Yellow Wallpaper and Other Stories | Atala / René
+word2vec,full,en,P10,Jeunesse 10 ans,3286,1.0,1.0,1.0,1.0,The Rough-Face Girl | Kensuke's Kingdom | The Magician's Elephant
+word2vec,full,en,P11,YA fantasy (15 ans),4909,1.0,1.0,1.0,1.0,A Quest of Heroes | Slumbering | Thorne
+word2vec,full,en,P12,Humour et satire,2978,1.0,1.0,1.0,1.0,"Dogshit Saved My Life | My Life and Hard Times | Are You There, Vodka? It's Me, Chelsea"
+word2vec,full,en,P13,Romance paranormale,2954,1.0,1.0,0.9,1.0,A Taste of Midnight | The Watcher | The Sweetest Dark
+word2vec,full,en,P14,Saga familiale,1504,1.0,1.0,0.6,1.0,What We Keep | Every Visible Thing | I See You Everywhere
+word2vec,full,en,P15,Thriller psychologique,173,0.3333333333333333,0.23463936301137822,0.1,0.3333333333333333,Drive | Pink Slips | The Last Time I Saw You
+word2vec,full,en,P16,Post-apocalyptique,739,1.0,1.0,0.9,1.0,The Postman | Eden | The Old Man and the Wasteland
+fasttext,text,fr,P01,Roman psychologique,1048,0.0,0.0,0.0,0.0,Zero Degree | Pinktoes: A Novel | Liberty's Crusade
+fasttext,text,fr,P02,Dystopie totalitaire,1398,0.3333333333333333,0.46927872602275644,0.2,1.0,Blueprints Of The Afterlife | The Hacker and the Ants | Running Black
+fasttext,text,fr,P03,Fantasy épique,1747,0.3333333333333333,0.2960819109658652,0.2,0.5,The Ghost Bride | Princess Ahira | Warrior Rising
+fasttext,text,fr,P04,Enquête policière,6727,0.3333333333333333,0.23463936301137822,0.2,0.3333333333333333,"Way to Go | If You Liked School, You'll Love Work | The Third Circle"
+fasttext,text,fr,P05,Romance légère,5620,0.3333333333333333,0.2960819109658652,0.2,0.5,"Liberty's Crusade | Tied to the Tracks | If You Liked School, You'll Love Work"
+fasttext,text,fr,P06,Seconde Guerre mondiale,435,0.0,0.0,0.1,0.14285714285714285,"Liberty's Crusade | The Diary of a Social Butterfly | If You Liked School, You'll Love Work"
+fasttext,text,fr,P07,Horreur surnaturelle,2387,0.0,0.0,0.1,0.25,"Liberty's Crusade | UnCONventional | If You Liked School, You'll Love Work"
+fasttext,text,fr,P08,Space opera,876,0.3333333333333333,0.46927872602275644,0.2,1.0,Liberty's Crusade | The Kitchens of Canton | Pinktoes: A Novel
+fasttext,text,fr,P09,Classique XIXe,4421,0.0,0.0,0.0,0.0,Pinktoes: A Novel | Zero Degree | Puckoon
+fasttext,text,fr,P10,Jeunesse 10 ans,3286,1.0,1.0,1.0,1.0,Sandokan: The Pirates of Malaysia | The Amulet of Samarkand | Air & Earth
+fasttext,text,fr,P11,YA fantasy (15 ans),4909,1.0,1.0,0.9,1.0,The Sailweaver's Son | Thinner Than Thou | The Eyes of Tamburah
+fasttext,text,fr,P12,Humour et satire,2978,0.3333333333333333,0.2960819109658652,0.6,0.5,Pinktoes: A Novel | The Diary of a Social Butterfly | Liberty's Crusade
+fasttext,text,fr,P13,Romance paranormale,2954,0.6666666666666666,0.5307212739772434,0.8,0.5,Sacrifice | Grave Visions | Haunted Moon
+fasttext,text,fr,P14,Saga familiale,1504,0.0,0.0,0.1,0.25,Liberty's Crusade | The Uncommon Reader | The Sea House
+fasttext,text,fr,P15,Thriller psychologique,173,0.0,0.0,0.0,0.0,The Jane Austen Book Club | Mike Nelson's Mind over Matters | Prozac Highway
+fasttext,text,fr,P16,Post-apocalyptique,739,0.0,0.0,0.1,0.25,Liberty's Crusade | The Kitchens of Canton | The Diary of a Social Butterfly
+fasttext,text,en,P01,Roman psychologique,1048,0.0,0.0,0.0,0.0,The Jane Austen Book Club | Freewill | A Hero's Tale
+fasttext,text,en,P02,Dystopie totalitaire,1398,0.6666666666666666,0.7653606369886217,0.6,1.0,The Kitchens of Canton | The Sowing | The Star Host
+fasttext,text,en,P03,Fantasy épique,1747,0.6666666666666666,0.5307212739772434,0.8,0.5,The Awakening of Ren Crown | The Wheel of Time: Boxed Set | The Knight
+fasttext,text,en,P04,Enquête policière,6727,0.6666666666666666,0.7039180890341347,0.7,1.0,Wraith | The Red Hand | House Rules
+fasttext,text,en,P05,Romance légère,5620,0.0,0.0,0.4,0.14285714285714285,Damaged Girls I | The Ice Age | Smoke
+fasttext,text,en,P06,Seconde Guerre mondiale,435,0.6666666666666666,0.7039180890341347,0.3,1.0,Rena's Promise | A Hero's Tale | To See You Again: A True Story of Love in a Time of War
+fasttext,text,en,P07,Horreur surnaturelle,2387,0.0,0.0,0.0,0.0,Tailchaser's Song | A Shade of Novak | Immortal Bride
+fasttext,text,en,P08,Space opera,876,0.6666666666666666,0.7039180890341347,0.6,1.0,"A World Out of Time | The Foundation Novels 7-Book Bundle: Foundation, Foundation and Empire, Second Foundation, Foundation's Edge, Foundation and Earth, Prelude to Foundation, Forward the Foundation | Ruin"
+fasttext,text,en,P09,Classique XIXe,4421,0.0,0.0,0.1,0.1111111111111111,Pinktoes: A Novel | The Jane Austen Book Club | Peter: The Untold True Story
+fasttext,text,en,P10,Jeunesse 10 ans,3286,1.0,1.0,1.0,1.0,Pobby and Dingan | Tales from Moominvalley | Pinocchio
+fasttext,text,en,P11,YA fantasy (15 ans),4909,1.0,1.0,1.0,1.0,Gone | Edgewood | Kingdom of Embers
+fasttext,text,en,P12,Humour et satire,2978,1.0,1.0,0.8,1.0,"The Squirrel that Dreamt of Madness | Sgt. Piggy's Lonely Hearts Club Comic: A Pearls Before Swine Treasury | Just Married, Please Excuse"
+fasttext,text,en,P13,Romance paranormale,2954,1.0,1.0,1.0,1.0,Craved | Shadowspell | Angels' Blood
+fasttext,text,en,P14,Saga familiale,1504,0.6666666666666666,0.7653606369886217,0.5,1.0,A Promise of Hope | A Sister's Promise | Coming Home
+fasttext,text,en,P15,Thriller psychologique,173,0.0,0.0,0.0,0.0,Magnolias in Paradise | Prozac Highway | Girl Soldier
+fasttext,text,en,P16,Post-apocalyptique,739,1.0,1.0,0.9,1.0,The Vagrant | Deception | Ashes
+fasttext,full,fr,P01,Roman psychologique,1048,0.0,0.0,0.1,0.2,Art and Lies | Snow | You Exist Too Much
+fasttext,full,fr,P02,Dystopie totalitaire,1398,0.6666666666666666,0.7653606369886217,0.6,1.0,The Stolen: Two Short Stories | The Meat Market | Venus Plus X
+fasttext,full,fr,P03,Fantasy épique,1747,1.0,1.0,0.9,1.0,The Written | Black Wolves | The Tower on the Rift
+fasttext,full,fr,P04,Enquête policière,6727,1.0,1.0,1.0,1.0,"Aunt Dimity: Detective | Through a Glass, Darkly | The Goodbye Look"
+fasttext,full,fr,P05,Romance légère,5620,1.0,1.0,1.0,1.0,His Perfect Imperfection | A Little Love Story | The Butterfly Garden
+fasttext,full,fr,P06,Seconde Guerre mondiale,435,0.3333333333333333,0.46927872602275644,0.4,1.0,Resistance | Coram Boy | One Night in Winter
+fasttext,full,fr,P07,Horreur surnaturelle,2387,1.0,1.0,1.0,1.0,The Lady in Yellow | The Witching Hour | A Choir of Ill Children
+fasttext,full,fr,P08,Space opera,876,0.3333333333333333,0.46927872602275644,0.5,1.0,Inversions | The Dervish House | Woken Furies
+fasttext,full,fr,P09,Classique XIXe,4421,1.0,1.0,1.0,1.0,Atala / René | Zofloya | The Yellow Wallpaper and Other Stories
+fasttext,full,fr,P10,Jeunesse 10 ans,3286,1.0,1.0,1.0,1.0,My Side of the Mountain | The Old Country | The Boggart and the Monster
+fasttext,full,fr,P11,YA fantasy (15 ans),4909,1.0,1.0,1.0,1.0,ArchEnemy | The Unsuspecting Mage | A Quest of Heroes
+fasttext,full,fr,P12,Humour et satire,2978,1.0,1.0,1.0,1.0,"Mike Nelson's Mind over Matters | The Bear in the Attic | The Dilbert Principle: A Cubicle's-Eye View of Bosses, Meetings, Management Fads & Other Workplace Afflictions"
+fasttext,full,fr,P13,Romance paranormale,2954,1.0,1.0,1.0,1.0,A Taste of Midnight | Love Is Hell | Eternal Island
+fasttext,full,fr,P14,Saga familiale,1504,0.6666666666666666,0.5307212739772434,0.6,0.5,The Sea House | Midnight Champagne | We Are Water
+fasttext,full,fr,P15,Thriller psychologique,173,0.0,0.0,0.3,0.2,Pink Slips | The Ethical Assassin | Drive
+fasttext,full,fr,P16,Post-apocalyptique,739,1.0,1.0,0.9,1.0,The After/Life | Eden | The Children of Men
+fasttext,full,en,P01,Roman psychologique,1048,0.0,0.0,0.1,0.16666666666666666,Souvenir | A Girl Is a Half-formed Thing | Art and Lies
+fasttext,full,en,P02,Dystopie totalitaire,1398,0.6666666666666666,0.5307212739772434,0.7,0.5,Venus Plus X | Elysium | The Stolen: Two Short Stories
+fasttext,full,en,P03,Fantasy épique,1747,0.6666666666666666,0.7653606369886217,0.9,1.0,The Written | The Riddle | The Second Siege
+fasttext,full,en,P04,Enquête policière,6727,1.0,1.0,1.0,1.0,Truly Devious | Vanishing Girl | Aunt Dimity: Detective
+fasttext,full,en,P05,Romance légère,5620,1.0,1.0,1.0,1.0,A Little Love Story | His Perfect Imperfection | God-Shaped Hole
+fasttext,full,en,P06,Seconde Guerre mondiale,435,0.3333333333333333,0.23463936301137822,0.5,0.3333333333333333,Coram Boy | One Night in Winter | Resistance
+fasttext,full,en,P07,Horreur surnaturelle,2387,1.0,1.0,1.0,1.0,The Lady in Yellow | A Choir of Ill Children | Red Hill
+fasttext,full,en,P08,Space opera,876,0.6666666666666666,0.7653606369886217,0.8,1.0,Death Star | Tiamat's Wrath | Woken Furies
+fasttext,full,en,P09,Classique XIXe,4421,1.0,1.0,1.0,1.0,Atala / René | Zofloya | The Yellow Wallpaper and Other Stories
+fasttext,full,en,P10,Jeunesse 10 ans,3286,1.0,1.0,1.0,1.0,The Very Persistent Gappers of Frip | The Rough-Face Girl | The Old Country
+fasttext,full,en,P11,YA fantasy (15 ans),4909,1.0,1.0,1.0,1.0,The Gathering | Huntress | A Quest of Heroes
+fasttext,full,en,P12,Humour et satire,2978,1.0,1.0,1.0,1.0,"Official Book Club Selection: A Memoir According to Kathy Griffin | Dogshit Saved My Life | Are You There, Vodka? It's Me, Chelsea"
+fasttext,full,en,P13,Romance paranormale,2954,1.0,1.0,0.9,1.0,A Taste of Midnight | Eternal Island | MacRieve
+fasttext,full,en,P14,Saga familiale,1504,1.0,1.0,0.5,1.0,What We Keep | Home Front | Every Visible Thing
+fasttext,full,en,P15,Thriller psychologique,173,0.3333333333333333,0.46927872602275644,0.3,1.0,The Last Time I Saw You | Drive | Promise Not to Tell
+fasttext,full,en,P16,Post-apocalyptique,739,1.0,1.0,0.8,1.0,Elysium | Eden | Far North
+sbert,text,fr,P01,Roman psychologique,1048,0.0,0.0,0.0,0.0,The Golden Man | A Journey of the Heart | Book One: Sporadic Memories
+sbert,text,fr,P02,Dystopie totalitaire,1398,0.0,0.0,0.1,0.16666666666666666,"Liberty's Crusade | Nausicaä of the Valley of the Wind, Vol. 1 | Lake Silence"
+sbert,text,fr,P03,Fantasy épique,1747,0.3333333333333333,0.2960819109658652,0.2,0.5,UnCONventional | Falling Kingdoms | The Demon Plague
+sbert,text,fr,P04,Enquête policière,6727,0.3333333333333333,0.23463936301137822,0.6,0.3333333333333333,Dark Need | The Red Hand | A Flash of Hex
+sbert,text,fr,P05,Romance légère,5620,0.0,0.0,0.4,0.2,Shadowed Love | For Fucks Sake | Love Songs For the Shy and Cynical
+sbert,text,fr,P06,Seconde Guerre mondiale,435,0.3333333333333333,0.46927872602275644,0.2,1.0,Rena's Promise | Pride of Baghdad | The Crystal Frontier
+sbert,text,fr,P07,Horreur surnaturelle,2387,0.0,0.0,0.1,0.125,All the Crooked Saints | Crowfeather’s Trial | Forsaken by the Others
+sbert,text,fr,P08,Space opera,876,0.3333333333333333,0.23463936301137822,0.4,0.3333333333333333,The Golden Man | The Anarchistic Colossus | Win
+sbert,text,fr,P09,Classique XIXe,4421,0.0,0.0,0.0,0.0,The Crystal Frontier | The Third Circle | A Rock and a Hard Place: One Boy's Triumphant Story
+sbert,text,fr,P10,Jeunesse 10 ans,3286,1.0,1.0,1.0,1.0,Walt Disney's Fantasyland | Pinocchio | Tales from Moominvalley
+sbert,text,fr,P11,YA fantasy (15 ans),4909,1.0,1.0,1.0,1.0,Magic Beginnings | Starlighter | The Awakening of Ren Crown
+sbert,text,fr,P12,Humour et satire,2978,0.6666666666666666,0.7039180890341347,0.5,1.0,The Queen and I | One Vacant Chair | Little Bitty Lies
+sbert,text,fr,P13,Romance paranormale,2954,0.3333333333333333,0.46927872602275644,0.7,1.0,A Shade of Novak | The Language of Thorns: Midnight Tales and Dangerous Magic | UnCONventional
+sbert,text,fr,P14,Saga familiale,1504,0.6666666666666666,0.5307212739772434,0.5,0.5,The Hazel Wood | Emma's Secret | A Sister's Promise
+sbert,text,fr,P15,Thriller psychologique,173,0.0,0.0,0.0,0.0,The Slide | Visions of Heat | Book One: Sporadic Memories
+sbert,text,fr,P16,Post-apocalyptique,739,0.0,0.0,0.2,0.125,Prince of Darkness | Nation | Curvaceous Condemnation
+sbert,text,en,P01,Roman psychologique,1048,0.0,0.0,0.0,0.0,Grl2grl 2: Short Fictions | The Land of Laughs | Hunted
+sbert,text,en,P02,Dystopie totalitaire,1398,0.0,0.0,0.1,0.2,Bound to the Prince | First and Only | The White Road
+sbert,text,en,P03,Fantasy épique,1747,0.3333333333333333,0.2960819109658652,0.3,0.5,UnCONventional | Sacrifice | Magical Mayhem
+sbert,text,en,P04,Enquête policière,6727,0.3333333333333333,0.23463936301137822,0.3,0.3333333333333333,Magical Mayhem | The Red Hand | A Flash of Hex
+sbert,text,en,P05,Romance légère,5620,0.3333333333333333,0.46927872602275644,0.5,1.0,More Than You Know | Desperate Hoodwives | Love on the Dark Side
+sbert,text,en,P06,Seconde Guerre mondiale,435,0.3333333333333333,0.46927872602275644,0.2,1.0,Rena's Promise | The Uncommon Reader | Zero Degree
+sbert,text,en,P07,Horreur surnaturelle,2387,0.3333333333333333,0.23463936301137822,0.3,0.3333333333333333,Marked by the Vampire | UnCONventional | Possession
+sbert,text,en,P08,Space opera,876,0.6666666666666666,0.5307212739772434,0.4,0.5,Bellwether | This Shattered World | Endless Universe
+sbert,text,en,P09,Classique XIXe,4421,0.0,0.0,0.1,0.14285714285714285,The Crystal Frontier | Cody: Clicking Beat on the Brink of Nada | A Rock and a Hard Place: One Boy's Triumphant Story
+sbert,text,en,P10,Jeunesse 10 ans,3286,1.0,1.0,1.0,1.0,Paws and Whiskers | Walt Disney's Fantasyland | Pinocchio
+sbert,text,en,P11,YA fantasy (15 ans),4909,1.0,1.0,1.0,1.0,Magical Mayhem | The High Lord | The Healer
+sbert,text,en,P12,Humour et satire,2978,0.6666666666666666,0.7039180890341347,0.5,1.0,10 Things to Do Before I Die | The Golden Man | Bone: The Complete Edition
+sbert,text,en,P13,Romance paranormale,2954,0.6666666666666666,0.5307212739772434,0.8,0.5,"Shadowed Love | The Morganville Vampires, Volume 2 | Hunted"
+sbert,text,en,P14,Saga familiale,1504,0.6666666666666666,0.7039180890341347,0.5,1.0,Emma's Secret | The Hazel Wood | Love Anthony
+sbert,text,en,P15,Thriller psychologique,173,0.0,0.0,0.0,0.0,Nightfall | Visions of Heat | Lake Silence
+sbert,text,en,P16,Post-apocalyptique,739,0.3333333333333333,0.23463936301137822,0.1,0.3333333333333333,The Last Four Things | Feersum Endjinn | In the After
+sbert,full,fr,P01,Roman psychologique,1048,0.0,0.0,0.1,0.16666666666666666,Homeland and Other Stories | Self | Stone Mattress: Nine Tales
+sbert,full,fr,P02,Dystopie totalitaire,1398,1.0,1.0,0.8,1.0,In the Country of Last Things | Baby | Elysium
+sbert,full,fr,P03,Fantasy épique,1747,1.0,1.0,1.0,1.0,Blood and Tempest | Gathering Darkness | The Knight
+sbert,full,fr,P04,Enquête policière,6727,1.0,1.0,1.0,1.0,The Unexpected Guest: Play (Acting Edition) | The Neighbor | The Wind Dancer
+sbert,full,fr,P05,Romance légère,5620,1.0,1.0,1.0,1.0,The Sweetest Taboo | A Little Love Story | Come Hell or High Water
+sbert,full,fr,P06,Seconde Guerre mondiale,435,0.6666666666666666,0.5307212739772434,0.5,0.5,The Rebellion of Jane Clarke | The Shawl | Jack and Rochelle: A Holocaust Story of Love and Resistance
+sbert,full,fr,P07,Horreur surnaturelle,2387,0.6666666666666666,0.7653606369886217,0.8,1.0,The Children of Old Leech: A Tribute to the Carnivorous Cosmos of Laird Barron | The Witching Hour | The Reviled
+sbert,full,fr,P08,Space opera,876,0.6666666666666666,0.5307212739772434,0.4,0.5,Skull Flowers | Ringworld's Children | The Last Legends of Earth
+sbert,full,fr,P09,Classique XIXe,4421,1.0,1.0,1.0,1.0,The Scarlet Letter | Thomas Hardy: Tess of the D'Urbervilles; The Mayor of Casterbridge; Far from the Madding Crowd | Cranford
+sbert,full,fr,P10,Jeunesse 10 ans,3286,1.0,1.0,1.0,1.0,Lost & Found | Jumanji | Ozma of Oz
+sbert,full,fr,P11,YA fantasy (15 ans),4909,1.0,1.0,1.0,1.0,The Riddle | Harley Merlin and the Secret Coven | Hollow Earth
+sbert,full,fr,P12,Humour et satire,2978,1.0,1.0,1.0,1.0,Dogshit Saved My Life | Napalm & Silly Putty | The Bear in the Attic
+sbert,full,fr,P13,Romance paranormale,2954,0.6666666666666666,0.7653606369886217,0.7,1.0,Out of this World | The Reviled | The Iron Legends
+sbert,full,fr,P14,Saga familiale,1504,0.6666666666666666,0.7039180890341347,0.7,1.0,Carry Her Heart | Tell the Wolves I'm Home | Love Anthony
+sbert,full,fr,P15,Thriller psychologique,173,0.0,0.0,0.1,0.25,Dead Man's Folly | Pink Slips | The Neighbor
+sbert,full,fr,P16,Post-apocalyptique,739,1.0,1.0,0.7,1.0,Elysium | The After/Life | Lost World
+sbert,full,en,P01,Roman psychologique,1048,0.0,0.0,0.1,0.16666666666666666,Homeland and Other Stories | Self | Stone Mattress: Nine Tales
+sbert,full,en,P02,Dystopie totalitaire,1398,1.0,1.0,0.8,1.0,In the Country of Last Things | Baby | Elysium
+sbert,full,en,P03,Fantasy épique,1747,1.0,1.0,1.0,1.0,Blood and Tempest | Gathering Darkness | The Knight
+sbert,full,en,P04,Enquête policière,6727,1.0,1.0,1.0,1.0,The Unexpected Guest: Play (Acting Edition) | The Neighbor | The Wind Dancer
+sbert,full,en,P05,Romance légère,5620,1.0,1.0,1.0,1.0,The Sweetest Taboo | A Little Love Story | Come Hell or High Water
+sbert,full,en,P06,Seconde Guerre mondiale,435,0.6666666666666666,0.5307212739772434,0.5,0.5,The Rebellion of Jane Clarke | The Shawl | Jack and Rochelle: A Holocaust Story of Love and Resistance
+sbert,full,en,P07,Horreur surnaturelle,2387,1.0,1.0,0.8,1.0,The Children of Old Leech: A Tribute to the Carnivorous Cosmos of Laird Barron | The Witching Hour | All Hallows' Eve
+sbert,full,en,P08,Space opera,876,0.6666666666666666,0.5307212739772434,0.4,0.5,Skull Flowers | Ringworld's Children | Nemesis Games
+sbert,full,en,P09,Classique XIXe,4421,1.0,1.0,1.0,1.0,The Scarlet Letter | Thomas Hardy: Tess of the D'Urbervilles; The Mayor of Casterbridge; Far from the Madding Crowd | Cranford
+sbert,full,en,P10,Jeunesse 10 ans,3286,1.0,1.0,1.0,1.0,Lost & Found | What-the-Dickens: The Story of a Rogue Tooth Fairy | The Silver Child
+sbert,full,en,P11,YA fantasy (15 ans),4909,1.0,1.0,1.0,1.0,The Riddle | Harley Merlin and the Secret Coven | Hollow Earth
+sbert,full,en,P12,Humour et satire,2978,1.0,1.0,1.0,1.0,Dogshit Saved My Life | Napalm & Silly Putty | The Bear in the Attic
+sbert,full,en,P13,Romance paranormale,2954,0.6666666666666666,0.7653606369886217,0.7,1.0,Out of this World | The Reviled | The Iron Legends
+sbert,full,en,P14,Saga familiale,1504,0.6666666666666666,0.7039180890341347,0.7,1.0,Carry Her Heart | Tell the Wolves I'm Home | Love Anthony
+sbert,full,en,P15,Thriller psychologique,173,0.3333333333333333,0.23463936301137822,0.1,0.3333333333333333,Dead Man's Folly | Pink Slips | The Child
+sbert,full,en,P16,Post-apocalyptique,739,1.0,1.0,0.8,1.0,Elysium | The After/Life | Lost World
